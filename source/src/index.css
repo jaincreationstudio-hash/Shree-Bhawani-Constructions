@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: currentColor;
+  }
+}
+
+/* Shree Bhawani Constructions Typography (Bricolage Grotesque + Plus Jakarta Sans + IBM Plex Mono) */
+.font-sb-display {
+  font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+}
+.font-sb-body {
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+.font-sb-mono {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth GPU-composited parallax containers */
+.parallax-layer {
+  will-change: transform, opacity;
+  transform: translate3d(0, 0, 0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .parallax-layer {
+    will-change: auto;
+    transform: none !important;
+  }
+}
